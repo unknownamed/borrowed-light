@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Borrowed Light · Community darkroom</title><link rel="stylesheet" href="style.css"></head>
+<body><header><span class="wordmark"><i></i> BORROWED LIGHT</span><button id="sound" aria-pressed="false">Sound off</button></header>
+<main><section class="intro"><p id="issue"></p><h1 id="title"></h1><p id="story"></p></section>
+<section class="work"><div class="board"><div class="sectionhead"><h2>Lamp schedule</h2><span id="progress"></span></div><div class="timetable"><div id="grid" role="group" aria-label="Night schedule"></div></div>
+<div class="key"><span><i class="open"></i>Available</span><span><i class="reserved"></i>Neighbour’s booking</span><span><i class="expose"></i>Your print</span><span><i class="cool"></i>Clean-up</span></div>
+<div class="note" id="note" aria-live="polite"></div><div class="controls"><button id="undo">Undo</button><button id="hint">Hint</button><button id="restart">Reset this night</button><button id="next" hidden>Next night →</button></div></div>
+<aside><div class="sectionhead"><h2>Print tray</h2></div><p>Choose a print, then choose its first open slot. Each print needs one extra slot to clear the bench.</p><div id="tray"></div></aside></section><footer>Community darkroom · A three-night scheduling puzzle <span id="level"></span></footer></main>
+<script type="module" src="game.js"></script></body></html>
